@@ -702,6 +702,15 @@
     "cancelled": false
   },
   {
+    "id": "bataclan-860",
+    "title": "THE BRIAN JONESTOWN MASSACRE",
+    "date": "2027-05-21T17:30:00+00:00",
+    "venue": "Bataclan",
+    "image": "https://billetterie.bataclan.fr/sites/hubber_site_bataclan8/files/2026-11/1080x1080_10.jpg",
+    "link": "https://www.bataclan.fr/evenement/the-brian-jonestown-massacre_2027-05-21",
+    "cancelled": false
+  },
+  {
     "id": "bataclan-834",
     "title": "KOVACS",
     "date": "2027-05-25T18:00:00+00:00",
