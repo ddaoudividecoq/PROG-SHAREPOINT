@@ -711,6 +711,15 @@
     "cancelled": false
   },
   {
+    "id": "bataclan-866",
+    "title": "4 QUARTS D'HEURE",
+    "date": "2027-05-22T18:00:00+00:00",
+    "venue": "Bataclan",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/88/5b/f8/885bf88a-dde9-ebf8-fb51-6f5962bbd171/cover.jpg/600x600bb.jpg",
+    "link": "https://www.bataclan.fr/evenement/4-quarts-dheure_2027-05-22",
+    "cancelled": false
+  },
+  {
     "id": "bataclan-834",
     "title": "KOVACS",
     "date": "2027-05-25T18:00:00+00:00",
@@ -735,6 +744,15 @@
     "venue": "Bataclan",
     "image": "https://billetterie.bataclan.fr/sites/hubber_site_bataclan8/files/2026-12/1080x1080_1.jpg",
     "link": "https://www.bataclan.fr/evenement/the-wailers_2027-06-08",
+    "cancelled": false
+  },
+  {
+    "id": "bataclan-867",
+    "title": "MORAT",
+    "date": "2027-06-16T18:00:00+00:00",
+    "venue": "Bataclan",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/46/42/f2/4642f22e-41fc-21e0-9e6a-9b7c9d57b4b7/21UMGIM42871.rgb.jpg/600x600bb.jpg",
+    "link": "https://www.bataclan.fr/evenement/morat_2027-06-16",
     "cancelled": false
   },
   {
@@ -771,6 +789,15 @@
     "venue": "Bataclan",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/31/4a/d0314a9b-1655-0c8b-2c99-1a1635e9fddc/859731531495_cover.jpg/600x600bb.jpg",
     "link": "https://www.bataclan.fr/evenement/esskalibur_2027-11-19",
+    "cancelled": false
+  },
+  {
+    "id": "bataclan-865",
+    "title": "ANNISOKAY",
+    "date": "2027-11-20T18:00:00+00:00",
+    "venue": "Bataclan",
+    "image": "https://billetterie.bataclan.fr/sites/hubber_site_bataclan8/files/2026-12/1080x1080_2.jpg",
+    "link": "https://www.bataclan.fr/evenement/annisokay_2027-11-20",
     "cancelled": false
   },
   {
