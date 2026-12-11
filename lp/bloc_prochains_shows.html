@@ -1,0 +1,46 @@
+<div id="lpc"><p class="m">Chargement de la programmation…</p></div>
+<style>
+#lpc{font-family:Montserrat,Arial,sans-serif;color:#fff;padding:4px 0 8px}
+#lpc .f{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 0 14px}
+#lpc .f button{font:700 12px Montserrat,Arial,sans-serif;border:1px solid #fff;background:none;color:#fff;border-radius:16px;padding:5px 11px;cursor:pointer}
+#lpc .f button.on{background:#fff;color:#050033}
+#lpc .g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 10px}
+#lpc a{color:#fff;text-decoration:none;font-size:13px;line-height:1.35;text-align:center;display:block}
+#lpc img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;margin-bottom:6px;background:#050033}
+#lpc b{display:block;text-transform:uppercase}
+#lpc .m{text-align:center;font-size:14px;margin:8px 0}
+#lpc .m a{text-decoration:underline;display:inline}
+@media(max-width:480px){#lpc .g{grid-template-columns:repeat(2,1fr)}}
+</style>
+<script>
+(function(){
+var URL_FLUX="https://ddaoudividecoq.github.io/PROG-SHAREPOINT/lp-accor.json";
+var MOIS=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+var el=document.getElementById("lpc"),cur="Tous",S=[],CATS=[];
+var auj=new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"});
+function j(d){var p=d.split("-");return{a:p[0],m:MOIS[p[1]-1],j:(+p[2])+(p[2]=="01"?"er":"")}}
+function dates(s){var a=j(s[0]),b=j(s[s.length-1]);
+ if(s.length==1)return a.j+" "+a.m+" "+a.a;
+ if((new Date(s[s.length-1])-new Date(s[0]))/864e5<=31){
+  if(a.m==b.m&&a.a==b.a)return"Du "+a.j+" au "+b.j+" "+b.m+" "+b.a;
+  return"Du "+a.j+" "+a.m+(a.a!=b.a?" "+a.a:"")+" au "+b.j+" "+b.m+" "+b.a}
+ return"Dès le "+a.j+" "+a.m+" "+a.a+" · "+s.length+" dates"}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function choix(){
+ if(cur!="Tous")return S.filter(function(e){return e.c==cur}).slice(0,9);
+ var o=[],i=0,go=true,cs=CATS.concat(["Autres"]);
+ while(o.length<9&&go){go=false;cs.forEach(function(c){var l=S.filter(function(e){return e.c==c});if(l[i]&&o.length<9){o.push(l[i]);go=true}});i++}
+ return o.sort(function(x,y){return x.s[0]<y.s[0]?-1:x.s[0]>y.s[0]?1:0})}
+function rendu(){
+ var cats=["Tous"].concat(CATS.filter(function(c){return S.some(function(e){return e.c==c})}));
+ el.innerHTML='<div class="f">'+cats.map(function(c){return'<button type="button" class="'+(c==cur?"on":"")+'" data-c="'+esc(c)+'">'+esc(c)+"</button>"}).join("")+'</div><div class="g">'+choix().map(function(e){
+  return'<a href="'+esc(e.l)+'" target="_blank" rel="noopener"><img src="'+esc(e.i)+'" alt="'+esc(e.t)+'" loading="lazy"><b>'+esc(e.t)+"</b>"+dates(e.s)+"</a>"}).join("")+"</div>"}
+el.onclick=function(ev){var c=ev.target.getAttribute&&ev.target.getAttribute("data-c");if(c){cur=c;rendu()}};
+fetch(URL_FLUX+"?h="+Math.floor(Date.now()/36e5)).then(function(r){return r.json()}).then(function(d){
+ CATS=d.categories;
+ S=d.shows.map(function(e){e.s=e.s.filter(function(x){return x>=auj});return e}).filter(function(e){return e.s.length});
+ S.sort(function(x,y){return x.s[0]<y.s[0]?-1:x.s[0]>y.s[0]?1:0});
+ if(!S.length)throw 0;rendu()
+}).catch(function(){el.innerHTML='<p class="m">Découvrez tous nos événements sur <a href="https://www.accorarena.com/fr/programmation" target="_blank" rel="noopener">accorarena.com</a></p>'});
+})();
+</script>

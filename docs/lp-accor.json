@@ -1,0 +1,850 @@
+{
+ "maj": "2026-12-11T16:45+01:00",
+ "categories": [
+  "Pop Stars",
+  "Rock/Metal",
+  "Urbain moderne",
+  "Rap/RnB",
+  "Variété FR",
+  "Légendes",
+  "Sport NBA",
+  "MMA"
+ ],
+ "shows": [
+  {
+   "t": "Orelsan",
+   "c": "Rap/RnB",
+   "s": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/orelsan--542ab",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/7a0f72dc-6b89-4537-8880-b2f809e83018.jpg",
+   "auto": false
+  },
+  {
+   "t": "PARIS BASKETBALL vs ÉTOILE ROUGE DE BELGRADE",
+   "c": "Autres",
+   "s": [
+    "2026-12-30"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/paris-basketball-vs-etoile-rouge-de-belgrade--36ad2",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/afb52610-8b9f-4352-872a-f6ceeb5551c7.jpg",
+   "auto": false
+  },
+  {
+   "t": "ALL STAR GAME BETCLIC",
+   "c": "Autres",
+   "s": [
+    "2027-01-02"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/all-star-game-betclic--3b9c0",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/1c682537-0ad5-44a8-8fbc-52bcb3635ea7.jpg",
+   "auto": false
+  },
+  {
+   "t": "FLORENT PAGNY",
+   "c": "Variété FR",
+   "s": [
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/florent-pagny--65920",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/df646fd9-cfbb-49aa-8208-f6b2d296b1e7.jpg",
+   "auto": false
+  },
+  {
+   "t": "NBA Paris Games 2027",
+   "c": "Sport NBA",
+   "s": [
+    "2027-01-14"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/nba-paris-games-2027--998d6",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/e1ed57c0-41e7-4e6e-879f-3e0330b1b7f3.jpg",
+   "auto": true
+  },
+  {
+   "t": "PARIS BASKETBALL VS LDLC ASVEL",
+   "c": "Autres",
+   "s": [
+    "2027-01-16"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/paris-basketball-vs-ldlc-asvel--88b5d",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/e4db6065-ab53-493c-8792-311d652c6a2b.jpg",
+   "auto": false
+  },
+  {
+   "t": "FINALE DE LA COUPE DE FRANCE DE HOCKEY 2027",
+   "c": "Autres",
+   "s": [
+    "2027-01-24"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/finale-de-la-coupe-de-france-de-hockey-2027--44cdc",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/b91a6c55-2658-4231-9e6d-09c74af6af2d.jpg",
+   "auto": false
+  },
+  {
+   "t": "2026-27 aespa LIVE TOUR–SYNK:Complæxity",
+   "c": "Autres",
+   "s": [
+    "2027-02-02"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/2026-27-aespa-live-toursynkcomplaexity--ccab2",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/34733cac-21a6-437d-89bd-055b478dffc4.jpg",
+   "auto": false
+  },
+  {
+   "t": "PARIS GRAND SLAM 2027",
+   "c": "Autres",
+   "s": [
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-07"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/paris-grand-slam-2027--75ea0",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/c0775830-46ec-4c96-8663-5708c94ff2c0.jpg",
+   "auto": false
+  },
+  {
+   "t": "Feu! Chatterton",
+   "c": "Rock/Metal",
+   "s": [
+    "2027-02-08",
+    "2027-02-09"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/feu-chatterton--03c9f",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/cec2b3c1-12cc-4f78-8259-bc0b1b76a9b0.jpg",
+   "auto": false
+  },
+  {
+   "t": "FIVE FINGER DEATH PUNCH",
+   "c": "Rock/Metal",
+   "s": [
+    "2027-02-10"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/five-finger-death-punch--a5a46",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/c0d5c170-993e-4d98-bf53-1da82850792a.jpg",
+   "auto": false
+  },
+  {
+   "t": "MEETING DE PARIS INDOOR 2027",
+   "c": "Autres",
+   "s": [
+    "2027-02-14"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/meeting-de-paris-indoor-2027--5fd96",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/04fa24bc-64ee-4fc0-9f58-dfec8008c9ec.jpg",
+   "auto": false
+  },
+  {
+   "t": "ELECTRIC CALLBOY",
+   "c": "Rock/Metal",
+   "s": [
+    "2027-02-15"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/electric-callboy--5d961",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/c0fb1c0c-bfba-4460-846d-925b6bd3a1a7.jpg",
+   "auto": false
+  },
+  {
+   "t": "Christophe Maé",
+   "c": "Variété FR",
+   "s": [
+    "2027-02-16",
+    "2027-02-17"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/christophe-mae--c5b34",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/c283e51e-d9b7-403d-9cab-c44c723df3c7.jpg",
+   "auto": false
+  },
+  {
+   "t": "ANDRE RIEU",
+   "c": "Autres",
+   "s": [
+    "2027-02-19"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/andre-rieu--e255f",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/75885ad8-ad04-48ba-9af5-e8b29a9e8c3e.jpg",
+   "auto": false
+  },
+  {
+   "t": "ALDEBERT",
+   "c": "Variété FR",
+   "s": [
+    "2027-02-20"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/aldebert--b3eb6",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/b9382f75-a593-43fe-bc21-808f9e7181df.jpg",
+   "auto": false
+  },
+  {
+   "t": "Disney Worlds Collide Concert Tour",
+   "c": "Autres",
+   "s": [
+    "2027-02-21"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/disney-worlds-collide-concert-tour--92163",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/3f0c3b33-82b6-4878-a959-1bd74c3b3d54.jpg",
+   "auto": false
+  },
+  {
+   "t": "CHARLI XCX",
+   "c": "Pop Stars",
+   "s": [
+    "2027-02-24"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/charli-xcx--d6a28",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/42b67860-ddc1-4a63-8693-4a0c7d7815ef.jpg",
+   "auto": false
+  },
+  {
+   "t": "KENSHI YONEZU",
+   "c": "Autres",
+   "s": [
+    "2027-02-26"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/kenshi-yonezu--b46d3",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/0556a94b-df6f-4e94-b762-378e3de8a72e.jpg",
+   "auto": false
+  },
+  {
+   "t": "PSG HAND VS FUCHSE BERLIN",
+   "c": "Autres",
+   "s": [
+    "2027-03-03"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/psg-hand-vs-fuchse-berlin--9d1e9",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/a5609bab-fd48-4dd6-82f9-a0e6ee0ded6f.jpg",
+   "auto": false
+  },
+  {
+   "t": "ANGÈLE",
+   "c": "Variété FR",
+   "s": [
+    "2027-03-08",
+    "2027-03-09",
+    "2027-03-10",
+    "2027-03-12",
+    "2027-03-13"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/angele--be804",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/be618057-e166-498e-bb6d-d9d8d64f9b50.jpg",
+   "auto": false
+  },
+  {
+   "t": "YUSTON XIII",
+   "c": "Rap/RnB",
+   "s": [
+    "2027-03-20"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/yuston-xiii--4ebb6",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/31c43e47-ec2c-4cb6-bb12-0bee07cbf527.jpg",
+   "auto": false
+  },
+  {
+   "t": "MAGIC SYSTEM",
+   "c": "Autres",
+   "s": [
+    "2027-03-21"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/magic-system--50118",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/7341afac-4fbe-4e2e-b983-2b0fba4c1ec6.jpg",
+   "auto": false
+  },
+  {
+   "t": "KEBLACK",
+   "c": "Urbain moderne",
+   "s": [
+    "2027-03-25"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/keblack--cfce8",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/b2eb0854-1fe4-4083-a81d-257ecb034b60.jpg",
+   "auto": false
+  },
+  {
+   "t": "ELGRANDETOTO - SALGOAT WORLD TOUR",
+   "c": "Rap/RnB",
+   "s": [
+    "2027-03-27"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/elgrandetoto-salgoat-world-tour--252fb",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/94b8dd42-b802-4911-b705-868e2cbc8c4e.jpg",
+   "auto": false
+  },
+  {
+   "t": "TEDDY SWIMS",
+   "c": "Pop Stars",
+   "s": [
+    "2027-03-30",
+    "2027-03-31"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/teddy-swims--5cc4d",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/3115d7f1-e7c2-4d3e-b28f-42ef34e43d8e.jpg",
+   "auto": false
+  },
+  {
+   "t": "Gracie Abrams: The Look at My Life Tour",
+   "c": "Pop Stars",
+   "s": [
+    "2027-04-08",
+    "2027-04-09",
+    "2027-04-12"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/gracie-abrams-the-look-at-my-life-tour--abe5b",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/27e20259-9bb2-40e7-914f-1ab5c4d861c5.jpg",
+   "auto": false
+  },
+  {
+   "t": "SIMPLE MINDS",
+   "c": "Légendes",
+   "s": [
+    "2027-04-10"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/simple-minds--e39ce",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/43f8384f-533f-49d5-94f2-286073b460e2.jpg",
+   "auto": false
+  },
+  {
+   "t": "GUY2BEZBAR",
+   "c": "Rap/RnB",
+   "s": [
+    "2027-04-17"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/guy2bezbar--ffc3f",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/78bf4f44-9147-414a-8729-43fa180a2926.jpg",
+   "auto": false
+  },
+  {
+   "t": "FINALES DE LA COUPE DE FRANCE 2027",
+   "c": "Autres",
+   "s": [
+    "2027-04-23",
+    "2027-04-24"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/finales-de-la-coupe-de-france-2027--b3abd",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/222b89ad-f8a5-4269-807b-ab025fb26fec.jpg",
+   "auto": false
+  },
+  {
+   "t": "CALEMA",
+   "c": "Autres",
+   "s": [
+    "2027-04-25"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/calema--81b6d",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/fcc89671-46fe-40c9-bff6-b7cf3e2d1d4e.jpg",
+   "auto": false
+  },
+  {
+   "t": "THIRTY SECONDS TO MARS",
+   "c": "Rock/Metal",
+   "s": [
+    "2027-04-26"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/thirty-seconds-to-mars--0b3c9",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/df3f2b9b-a138-4373-9dac-1b2c2ed031a0.jpg",
+   "auto": false
+  },
+  {
+   "t": "TIF",
+   "c": "Rap/RnB",
+   "s": [
+    "2027-04-28",
+    "2027-04-29"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/tif--6e0de",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/7519244f-4240-4d35-bbda-acc3c43b6858.jpg",
+   "auto": false
+  },
+  {
+   "t": "RICKY GERVAIS",
+   "c": "Autres",
+   "s": [
+    "2027-04-30"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/ricky-gervais--1b7c8",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/6b21b2ba-6900-4446-9d99-d6bb161c115e.jpg",
+   "auto": false
+  },
+  {
+   "t": "Chase Atlantic",
+   "c": "Rock/Metal",
+   "s": [
+    "2027-05-03"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/chase-atlantic--d582b",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/23c47a6a-db83-4340-8cac-f90f35c9f444.jpg",
+   "auto": false
+  },
+  {
+   "t": "LA MANO 1.9",
+   "c": "Rap/RnB",
+   "s": [
+    "2027-05-07"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/la-mano-19--1eacb",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/f56ec1a5-0e97-45ae-a026-5930b0a0fe71.jpg",
+   "auto": false
+  },
+  {
+   "t": "Finales de la Coupe de France Caisse d'Epargne de Handball 2027",
+   "c": "Autres",
+   "s": [
+    "2027-05-15",
+    "2027-05-16"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/finales-de-la-coupe-de-france-caisse-depargne-de-handball-2027--5df4b",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/a564d8c5-be2a-4b49-a632-b8f52d238c69.jpg",
+   "auto": true
+  },
+  {
+   "t": "SOMBR",
+   "c": "Pop Stars",
+   "s": [
+    "2027-05-22"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/sombr--b65f7",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/fa3c4045-d621-473c-925c-6764e2933a38.jpg",
+   "auto": false
+  },
+  {
+   "t": "JORJA SMITH",
+   "c": "Rap/RnB",
+   "s": [
+    "2027-05-27"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/jorja-smith--dbb43",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/13629195-10ed-4b10-937f-8ecbe160670d.jpg",
+   "auto": false
+  },
+  {
+   "t": "SUZANE",
+   "c": "Variété FR",
+   "s": [
+    "2027-05-29",
+    "2028-03-25"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/suzane--19a60",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/4ac0e6ac-15a4-4651-a757-8323aeb2ba4c.jpg",
+   "auto": false
+  },
+  {
+   "t": "TAYC - JOYA TOUR",
+   "c": "Urbain moderne",
+   "s": [
+    "2027-06-01",
+    "2027-06-02",
+    "2027-06-03"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/tayc-joya-tour--4fda9",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/825e779a-411d-4088-abf4-b6f2db8fa30f.jpg",
+   "auto": false
+  },
+  {
+   "t": "Finale Daikin Starligue 2027",
+   "c": "Autres",
+   "s": [
+    "2027-06-05"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/finale-daikin-starligue-2027--e4512",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/30d407ee-fa7f-4a82-9a49-9ea3936ad154.jpg",
+   "auto": false
+  },
+  {
+   "t": "Fall Out Boy",
+   "c": "Rock/Metal",
+   "s": [
+    "2027-06-10"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/fall-out-boy--53a2c",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/2cf9f2a6-685d-4155-b646-0839ec313dcd.jpg",
+   "auto": false
+  },
+  {
+   "t": "TAME IMPALA",
+   "c": "Rock/Metal",
+   "s": [
+    "2027-06-12",
+    "2027-06-13"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/tame-impala--684d3",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/23642859-4c18-4b27-afa2-d18a5c6e43d9.jpg",
+   "auto": false
+  },
+  {
+   "t": "STAR ACADEMY TOUR 2027",
+   "c": "Variété FR",
+   "s": [
+    "2027-06-19"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/star-academy-tour-2027--7ec05",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/14daddd8-9019-4304-8011-b5154a232d2d.jpg",
+   "auto": false
+  },
+  {
+   "t": "FUN RADIO IBIZA EXPERIENCE",
+   "c": "Autres",
+   "s": [
+    "2027-06-24"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/fun-radio-ibiza-experience--02957",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/8fe4dc61-f653-4b27-a11e-bebedbb153c2.jpg",
+   "auto": false
+  },
+  {
+   "t": "DON OMAR",
+   "c": "Urbain moderne",
+   "s": [
+    "2027-06-25"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/don-omar--0498e",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/d6498a60-d780-45a7-b813-0a6634a69653.jpg",
+   "auto": false
+  },
+  {
+   "t": "500 VOIX POUR JOHNNY",
+   "c": "Variété FR",
+   "s": [
+    "2027-06-27"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/500-voix-pour-johnny--46fd9",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/4d0a25d2-9443-4289-ae26-b3e191876603.jpg",
+   "auto": false
+  },
+  {
+   "t": "SANTANA",
+   "c": "Légendes",
+   "s": [
+    "2027-07-07"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/santana--37bed",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/0ca2b6a6-5542-4f39-9290-95f2ef18c0b1.jpg",
+   "auto": false
+  },
+  {
+   "t": "TOTO",
+   "c": "Légendes",
+   "s": [
+    "2027-07-08"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/toto--a8419",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/ee5961b2-f5f5-4201-9346-b4a1ee03c727.jpg",
+   "auto": false
+  },
+  {
+   "t": "JAMIROQUAI",
+   "c": "Pop Stars",
+   "s": [
+    "2027-07-09",
+    "2027-07-10"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/jamiroquai--33b3b",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/8de39134-bf72-4142-a73b-296620e709d3.jpg",
+   "auto": false
+  },
+  {
+   "t": "SCORPIONS",
+   "c": "Légendes",
+   "s": [
+    "2027-07-12"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/scorpions--f8603",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/9ddc66b3-16c6-4856-9060-cd58d37ba5a2.jpg",
+   "auto": false
+  },
+  {
+   "t": "Internationaux de France Gymnastique 27",
+   "c": "Autres",
+   "s": [
+    "2027-08-27",
+    "2027-08-28"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/internationaux-de-france-gymnastique-27--4785a",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/3ecf7e7f-2a42-45da-b53b-629df36e9756.jpg",
+   "auto": true
+  },
+  {
+   "t": "Julien Clerc",
+   "c": "Légendes",
+   "s": [
+    "2027-10-09"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/julien-clerc--0d99a",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/cd8c178b-f034-4fa8-b4c6-7c0724561c1a.jpg",
+   "auto": false
+  },
+  {
+   "t": "MIKA",
+   "c": "Pop Stars",
+   "s": [
+    "2027-10-14",
+    "2027-10-15"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/mika--9b955",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/e539b17f-714d-486c-94f6-7e03627d806d.jpg",
+   "auto": false
+  },
+  {
+   "t": "MOSIMANN",
+   "c": "Autres",
+   "s": [
+    "2027-10-16"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/mosimann--1c4eb",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/b445b2de-0123-486f-8e78-1cb91f1fe782.jpg",
+   "auto": false
+  },
+  {
+   "t": "AIRBOURNE",
+   "c": "Rock/Metal",
+   "s": [
+    "2027-10-30"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/airbourne--46b30",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/82dd167c-3c27-4055-9a3d-7704505ee27c.jpg",
+   "auto": false
+  },
+  {
+   "t": "EDDY DE PRETTO",
+   "c": "Variété FR",
+   "s": [
+    "2027-11-02"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/eddy-de-pretto--3b8f8",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/40bd2306-f3e5-4aab-a45a-a775cb09b1c8.jpg",
+   "auto": false
+  },
+  {
+   "t": "Michel Polnareff",
+   "c": "Légendes",
+   "s": [
+    "2027-11-04"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/michel-polnareff--9fc1b",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/43d044d8-4208-46e3-84e2-18f1285c48e2.jpg",
+   "auto": false
+  },
+  {
+   "t": "POWERWOLF / APOCALYPTICA / MAJESTICA",
+   "c": "Rock/Metal",
+   "s": [
+    "2027-11-05"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/powerwolf-apocalyptica-majestica--0ed5d",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/63ee5c10-80f9-40d7-8f33-89488ab0e28a.jpg",
+   "auto": false
+  },
+  {
+   "t": "TEXAS",
+   "c": "Rock/Metal",
+   "s": [
+    "2027-11-06"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/texas--6e96b",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/ecb99d0b-233e-4712-866e-f19bcb6bec80.jpg",
+   "auto": false
+  },
+  {
+   "t": "LANDMVRKS",
+   "c": "Rock/Metal",
+   "s": [
+    "2027-11-13"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/landmvrks--41746",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/9da5a105-5f5e-447d-b552-efca12ee03c7.jpg",
+   "auto": false
+  },
+  {
+   "t": "Laura Pausini",
+   "c": "Pop Stars",
+   "s": [
+    "2027-11-14"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/laura-pausini--b55ac",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/70b778bc-2293-4ea9-bf32-0fd2b94d0c83.jpg",
+   "auto": false
+  },
+  {
+   "t": "HOSHI",
+   "c": "Variété FR",
+   "s": [
+    "2027-11-18"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/hoshi--ece64",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/9efb79c9-50e5-4c32-a72f-b820200c1ac5.jpg",
+   "auto": false
+  },
+  {
+   "t": "BIGFLO & OLI",
+   "c": "Rap/RnB",
+   "s": [
+    "2027-11-19"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/bigflo-and-oli--cc5d9",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/c3206c7a-3cb2-40f4-966a-079b894cd431.jpg",
+   "auto": false
+  },
+  {
+   "t": "VIANNEY",
+   "c": "Variété FR",
+   "s": [
+    "2027-11-26",
+    "2027-11-27"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/vianney--652cb",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/747c5a60-2937-41b3-94ec-24b56015bfe7.jpg",
+   "auto": false
+  },
+  {
+   "t": "CHARLOTTE CARDIN",
+   "c": "Pop Stars",
+   "s": [
+    "2027-12-04",
+    "2027-12-05"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/charlotte-cardin--d85fc",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/b1d58d17-d986-4a4c-bd89-9122cb7bfdaa.jpg",
+   "auto": false
+  },
+  {
+   "t": "FOREVER 90's",
+   "c": "Variété FR",
+   "s": [
+    "2027-12-07"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/forever-90s--d3809",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/f9606c89-6720-449e-8f5a-839e92d3f71e.jpg",
+   "auto": false
+  },
+  {
+   "t": "POMME",
+   "c": "Variété FR",
+   "s": [
+    "2027-12-08"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/pomme--49e50",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/f8cc7ba9-870f-4784-8fb3-ecaaea08829c.jpg",
+   "auto": false
+  },
+  {
+   "t": "CHRISTOPHE WILLEM",
+   "c": "Variété FR",
+   "s": [
+    "2027-12-09"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/christophe-willem--e84e3",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/524dfda2-3ced-4166-addf-8e386fa82133.jpg",
+   "auto": false
+  },
+  {
+   "t": "GAËL FAYE",
+   "c": "Variété FR",
+   "s": [
+    "2027-12-10"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/gael-faye--0da70",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/cbc07ffa-6585-4f21-a8ad-1489bb10cb79.jpg",
+   "auto": false
+  },
+  {
+   "t": "LA FEVE",
+   "c": "Rap/RnB",
+   "s": [
+    "2027-12-11"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/la-feve--2587a",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/67362e8e-8d4f-4330-b1b7-34e53e4ed83b.jpg",
+   "auto": false
+  },
+  {
+   "t": "Favé",
+   "c": "Rap/RnB",
+   "s": [
+    "2028-01-06"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/fave--be9bc",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/f601be9a-d29d-42d5-bac0-8d9b28d4f42f.jpg",
+   "auto": false
+  },
+  {
+   "t": "TURN 38",
+   "c": "Autres",
+   "s": [
+    "2028-01-29",
+    "2028-01-30"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/turn-38--aa672",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/16da4c10-dfe3-4ceb-854a-77501b88c004.jpg",
+   "auto": true
+  },
+  {
+   "t": "MC SOLAAR",
+   "c": "Rap/RnB",
+   "s": [
+    "2028-02-29"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/mc-solaar--1a3a8",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/b9d3b2ea-999c-4ec4-b471-875038bd0ec6.jpg",
+   "auto": false
+  },
+  {
+   "t": "ERA - The Ameno Tour",
+   "c": "Autres",
+   "s": [
+    "2028-03-04"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/era-the-ameno-tour--86f88",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/30e42b82-ee85-44a0-9982-2348d507c2cc.jpg",
+   "auto": false
+  },
+  {
+   "t": "LES FOLIES DE JARRY",
+   "c": "Autres",
+   "s": [
+    "2028-03-23"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/les-folies-de-jarry--d30a1",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/cc7b525c-f75b-4a16-9cd0-3926e1383787.jpg",
+   "auto": false
+  },
+  {
+   "t": "THEA",
+   "c": "Autres",
+   "s": [
+    "2028-04-14"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/thea--fed2d",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/e95b6349-7290-4b7c-80f5-3b8685136f81.jpg",
+   "auto": false
+  },
+  {
+   "t": "VITAA & SLIMANE",
+   "c": "Variété FR",
+   "s": [
+    "2028-11-30",
+    "2028-12-01",
+    "2028-12-02"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/vitaa-and-slimane--f17e5",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/6a2b6b1f-d537-4c35-b8d1-1cebb2efc0dc.jpg",
+   "auto": false
+  }
+ ],
+ "a_classer": [
+  "NBA Paris Games 2027 (2027-01-14) -> Sport NBA [sous-genre du site : BASKETBALL]",
+  "Finales de la Coupe de France Caisse d'Epargne de Handball 2027 (2027-05-15) -> Autres [sous-genre du site : HANDBALL]",
+  "TURN 38 (2028-01-29) -> Autres [sous-genre du site : KART]",
+  "Internationaux de France Gymnastique 27 (2027-08-27) -> Autres [sous-genre du site : GYMNASTIQUE]"
+ ]
+}
