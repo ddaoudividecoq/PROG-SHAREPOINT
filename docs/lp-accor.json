@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T04:48+01:00",
+ "maj": "2026-12-14T21:58+01:00",
  "categories": [
   "Pop Stars",
   "Rock/Metal",
@@ -766,6 +766,17 @@
    "auto": false
   },
   {
+   "t": "THEODORA",
+   "c": "Rap/RnB",
+   "s": [
+    "2027-12-13",
+    "2027-12-14"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/theodora--3657b",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/c2413050-96f0-4e10-bfca-b9cde02d1378.jpg",
+   "auto": true
+  },
+  {
    "t": "Favé",
    "c": "Rap/RnB",
    "s": [
@@ -817,6 +828,16 @@
    "auto": false
   },
   {
+   "t": "ADÈLE CASTILLON",
+   "c": "Rock/Metal",
+   "s": [
+    "2028-04-10"
+   ],
+   "l": "https://www.accorarena.com/fr/programmation/adele-castillon--f0399",
+   "i": "https://www.accorarena.com/uploads/aha/generated/w400,h400,fcrop,q85/5062b52e-1e88-4819-bbcb-44a413b6f4a9.jpg",
+   "auto": true
+  },
+  {
    "t": "THEA",
    "c": "Autres",
    "s": [
@@ -839,5 +860,8 @@
    "auto": false
   }
  ],
- "a_classer": []
+ "a_classer": [
+  "THEODORA (2027-12-13) -> Rap/RnB [sous-genre du site : RNB SOUL FUNK DISCO]",
+  "ADÈLE CASTILLON (2028-04-10) -> Rock/Metal [sous-genre du site : POP ROCK FOLK]"
+ ]
 }
