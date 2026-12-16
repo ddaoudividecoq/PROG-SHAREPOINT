@@ -507,7 +507,7 @@
     "title": "LA QUEERALE",
     "date": "2027-02-13T18:00:00+00:00",
     "venue": "Bataclan",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/80/d0/9d80d012-e696-1b9c-e012-2a7e203b22f5/artwork.jpg/600x600bb.jpg",
+    "image": "https://billetterie.bataclan.fr/sites/hubber_site_bataclan8/files/2026-12/q12_concert_1080x1080.jpg",
     "link": "https://www.bataclan.fr/evenement/la-queerale_2027-02-13",
     "cancelled": false
   },
@@ -762,6 +762,15 @@
     "venue": "Bataclan",
     "image": "https://billetterie.bataclan.fr/sites/hubber_site_bataclan8/files/2026-12/1080x1080_5.jpg",
     "link": "https://www.bataclan.fr/evenement/morat_2027-06-16",
+    "cancelled": false
+  },
+  {
+    "id": "bataclan-875",
+    "title": "MILO J",
+    "date": "2027-06-25T18:00:00+00:00",
+    "venue": "Bataclan",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/a6/33/f5a63325-8bd8-7e36-8850-878e2522169e/196873615486.jpg/600x600bb.jpg",
+    "link": "https://www.bataclan.fr/evenement/milo-j_2027-06-25",
     "cancelled": false
   },
   {
