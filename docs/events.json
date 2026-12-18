@@ -620,6 +620,15 @@
     "cancelled": false
   },
   {
+    "id": "bataclan-878",
+    "title": "WUNDERHORSE",
+    "date": "2027-03-26T19:00:00+00:00",
+    "venue": "Bataclan",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7b/7b/4a/7b7b4a32-f2ff-fdb1-cb05-7f7332c812cc/cover.jpg/600x600bb.jpg",
+    "link": "https://www.bataclan.fr/evenement/wunderhorse_2027-03-26",
+    "cancelled": false
+  },
+  {
     "id": "bataclan-832",
     "title": "ANNA TSUCHIYA",
     "date": "2027-03-31T18:00:00+00:00",
@@ -771,7 +780,8 @@
     "venue": "Bataclan",
     "image": "https://billetterie.bataclan.fr/sites/hubber_site_bataclan8/files/2026-12/1080x1080_7.jpg",
     "link": "https://www.bataclan.fr/evenement/milo-j_2027-06-25",
-    "cancelled": false
+    "cancelled": false,
+    "dateEnd": "2027-06-26T18:00:00+00:00"
   },
   {
     "id": "bataclan-872",
